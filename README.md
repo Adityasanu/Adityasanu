@@ -1,10 +1,20 @@
-- 👋 Hi, I’m @Adityasanu
-- 👀 I’m interested in ...coding
-- 🌱 I’m currently learning ...javascript
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+Hi, I'm Aditya Sanu
+Cybersecurity Enthusiast & Unity Game Developer
 
-<!---
-Adityasanu/Adityasanu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+About Me
+- Passionate about security and game development
+- Learning ethical hacking & secure coding
+- Building interactive projects with Unity
+
+Tech Stack
+- Languages
+- Cybersecurity tools
+- Game development tools
+
+Current Focus
+- Improving cybersecurity skills
+- Building Unity projects
+
+Connect with me
+- LinkedIn:https://www.linkedin.com/in/aditya-sanu/
+- Portfolio:
