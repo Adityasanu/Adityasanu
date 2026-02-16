@@ -4,13 +4,13 @@ Cybersecurity Enthusiast & Unity Game Developer
 
 About Me
 - Passionate about security and game development
-- Learning ethical hacking & secure coding
+- Learning ethical hacking
 - Building interactive projects with Unity
 
 Tech Stack
-- Languages
-- Cybersecurity tools
-- Game development tools
+- Languages: Python,C++,JavaScript,Java,C#
+- Cybersecurity tools: Wireshark,Nmap,Burp Suite,Nessus,Kali Linux,Autopsy
+- Game development tools: Unity,C#,Game Physics,Level Design
 
 Current Focus
 - Improving cybersecurity skills
